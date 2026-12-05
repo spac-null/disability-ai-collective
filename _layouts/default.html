@@ -336,6 +336,7 @@
                     </ul>
                 </div>
 
+                {% if site.newsletter_enabled %}{% comment %} Off since the subscribe service died with Trident (2026-12). {% endcomment %}
                 <div class="site-footer__section">
                     {% if _nl %}
                       {% assign _nf = "Abonneren|Nieuwe essays (in het Engels) in je inbox.|E-mailadres|je@email.nl|Hoe vaak|Wekelijks overzicht|Elk artikel|Aanmelden|Je bent al aangemeld.|Kijk in je inbox om te bevestigen.|Er ging iets mis. Probeer het opnieuw." | split: "|" %}
@@ -378,6 +379,7 @@
                     });
                     </script>
                 </div>
+                {% endif %}
             </div>
 
             <div class="site-footer__bottom">

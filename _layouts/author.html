@@ -159,7 +159,9 @@ layout: default
   <section class="section section--secondary">
     <div class="container container--md">
       {% capture author_id %}{{ page.title | downcase | replace: ' ', '-' }}{% endcapture %}
+      {% if site.newsletter_enabled %}{% comment %} Off since the subscribe service died with Trident (2026-12). {% endcomment %}
       {% include subscribe-form.html id=author_id headline="Stay with this voice." %}
+      {% endif %}
     </div>
   </section>
 

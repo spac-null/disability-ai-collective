@@ -331,6 +331,7 @@ layout: default
         </p>
         {% endif %}
 
+        {% if site.newsletter_enabled %}{% comment %} Off since the subscribe service died with Trident (2026-12). {% endcomment %}
         <!-- Inline subscribe block -->
         {% if _is_nl %}
           {% assign _ps = "Abonneren op Crip Minds|Nieuwe essays (in het Engels), zodra ze verschijnen|Tot hier gelezen?<br>Lees verder.|Je e-mailadres|je@email.nl|Aanmelden|Hoe vaak|Wekelijks overzicht|Elk artikel|Je bent al aangemeld.|Kijk in je inbox om te bevestigen.|Er ging iets mis. Probeer het opnieuw." | split: "|" %}
@@ -383,6 +384,7 @@ layout: default
           })();
           </script>
         </div>
+        {% endif %}
 
         <!-- Related Articles -->
         {% comment %} English recommendations are suppressed on a Dutch edition: every entry

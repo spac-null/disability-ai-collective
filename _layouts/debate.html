@@ -119,6 +119,7 @@ layout: default
       <!-- Footer -->
       <footer class="post-footer">
 
+        {% if site.newsletter_enabled %}{% comment %} Off since the subscribe service died with Trident (2026-12). {% endcomment %}
         <!-- Subscribe -->
         <div class="post-subscribe" aria-label="Subscribe to Crip Minds">
           <p class="post-subscribe__eyebrow">New essays, when they publish</p>
@@ -162,6 +163,7 @@ layout: default
           })();
           </script>
         </div>
+        {% endif %}
 
         <!-- Related -->
         {% assign curated = site.data.related[page.slug] %}

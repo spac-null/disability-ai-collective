@@ -110,3 +110,7 @@ defaults:
       layout: "post"
       author: "Crip Minds"
       lang: "nl"
+
+# Newsletter signup forms. Off: the subscribe service (subscribe.cripminds.com) went down with
+# the Trident server around 2 Nov 2026. Set to true once a new service is live.
+newsletter_enabled: false
